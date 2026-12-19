@@ -4,7 +4,7 @@
 // @version      1.0.1
 // @description  去除彭博的订阅提示并显示更多内容（不一定能完全显示）
 // @author       鬼影233
-// @license      MIT
+// @license      MITNC-1.0
 // @match        https://www.bloomberg.com/*
 // @exclude      https://www.bloomberg.com/toaster/*
 // @icon         https://www.bloomberg.com/favicon-black.png
